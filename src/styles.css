@@ -1,0 +1,12 @@
+*{
+    font-family: sans-serif;
+}
+
+.header{
+    border-bottom: 1px solid grey;
+    margin-bottom: 10px;
+}
+.code-block{
+    border-bottom: 1px solid grey;
+    padding: 10px 0;
+}    
